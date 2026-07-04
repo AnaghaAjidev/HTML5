@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <style>
+            .container{
+                border:solid;
+                width:350px;
+                height:300px;
+                position: absolute;
+            }
+            .circle{
+                background-color:red;
+                width:50px;
+                height:50px;
+                position: absolute;
+                border-radius: 50%;
+                top:100px;
+                left:0px;
+                animation: movecircle 4s infinite linear;
+            }
+            @keyframes movecircle{
+                0%{left:0;background-color:blue}
+                50%{left:300px;background-color:maroon}
+                100%{left:0;background-color:violet}
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="circle"></div>
+        </div>
+    </body>
+</html>

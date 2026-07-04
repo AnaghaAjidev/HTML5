@@ -1,0 +1,112 @@
+<html>
+    <head>
+    <style>
+        /* p{
+            text-align: center;
+            font-size:18px;
+            color: blue;
+        }
+        p{
+            color: red !important;
+        }
+        p{
+            color:violet;
+        } */
+
+/* targets all <h1> inside <div>*/
+        div h1{
+            color: brown;
+            font-size: 30px;
+            font-family: Georgia;
+        }
+/* targets only direct <img> children of <div>*/
+        div>img{
+            border:groove;
+            border-color: blueviolet;
+            border-width:10px ;
+        }
+/* targets <p> immediately after <h1>*/
+        h1+p{
+            font-size: 20px;
+            font-family: Arial;
+            color: green;
+        }
+/* targets all <font> after <h1>*/
+        h1~font{
+            font-size: 20px;
+        }
+        #d{
+            border-style: groove;
+            padding: 20px;
+            display:flex;
+            flex-direction: row-reverse;
+            justify-content:space-evenly;
+            gap: 10px;
+            background-color: rgb(181, 179, 177);
+        }
+        #d1{
+            background-color: rgb(109, 103, 109);
+            border-style: double;
+            border-radius:10px;
+            border-color: blue;
+            padding: 20px;
+            margin: 10px;
+            width:100px;
+            height:300px;
+            color: white;
+        }
+    nav a{
+        background-color: rgb(124, 77, 200);
+        padding: 8px 12px;
+        display: inline-block;
+        margin: 5px;
+    }
+    nav a:hover{
+        background-color: green;
+        border-radius: 5px;
+    }
+    div{
+        margin-left:calc(10px*2);
+    }
+    
+    </style>
+    </head>
+    <body>
+        <!-- <div contenteditable="false">
+            HELLO GOOD MORNING!!!
+        </div>
+        <p>
+            Welcome to the world of Coding!!!<br>
+            Hope all are doing well<br>
+        </p> -->
+        <div>
+            <h1>Welcome to the Day 4 HTML Class</h1>
+            <p>It is very well explained and interactive class</p>
+            <img src="C:\Users\anagh\OneDrive\Pictures\Saved Pictures\download (1).jpeg" width="400px" height="200px" ><br><br>
+        <h1>Haiiiii!!!!</h1>
+            <font color="blue">Thankyou for listening!!!</font>
+        </div>
+        <h1>FLEXBOX</h1>
+        <div id="d">
+            <div id="d1">HTML
+            <p>HTML is the standard markup language for Web pages.
+With HTML you can create your own Website.
+HTML is easy to learn</p></div>
+            <div id="d1">CSS
+            <p>CSS is the language we use to style an HTML document.
+CSS describes how HTML elements should be displayed.
+This tutorial will teach you CSS from basic to advanced.</p></div>
+            <div id="d1">JAVASCRIPT
+                <p>JavaScript is the programming language of the web.
+It can calculate, manipulate and validate data.
+It can update and change both HTML and CSS.</p>
+            </div>
+        </div><br><br><br>
+        <nav>
+            <button><a href="webpage1.html">HOME</a></button>
+            <button><a href="webpage7.html">ABOUT</a></button>
+            <button><a href="webpage5.html">GALLERY</a></button>
+        </nav>
+        <div>NAME: Anagha </div>
+    </body>
+</html>
